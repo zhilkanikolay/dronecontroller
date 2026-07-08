@@ -71,15 +71,9 @@ The program prints mission progress to stdout and writes SITL logs to `logs/sitl
 
 ## Troubleshooting
 
-- CMake cannot find MAVSDK:
-  - verify MAVSDK is installed
-  - re-run CMake configure after installation
-- SITL does not start:
-  - verify `SIM_VEHICLE_PATH` and `VEHICLE_DIR` in `src/Config.h`
-  - confirm Python 3 is available in `PATH`
-- MAVSDK connection timeout:
-  - check that SITL output endpoint matches `CONNECTION_URL`
-  - inspect `logs/sitl.log` for startup failures
+- CMake cannot find MAVSDK: verify MAVSDK is installed, then re-run CMake configure.
+- SITL does not start: verify `SIM_VEHICLE_PATH` and `VEHICLE_DIR` in `src/Config.h`, and confirm Python 3 is available in `PATH`.
+- MAVSDK connection timeout: check that SITL output endpoint matches `CONNECTION_URL`, then inspect `logs/sitl.log` for startup failures.
 
 ## Notes
 
