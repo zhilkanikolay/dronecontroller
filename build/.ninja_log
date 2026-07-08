@@ -1,0 +1,12 @@
+# ninja log v7
+2	66	1783523448910791670	CMakeFiles/drone_controller.dir/src/Utils.cpp.o	77212d7cf8798e1a
+2	250	1783523448910262495	CMakeFiles/drone_controller.dir/src/PID.cpp.o	7f7e05dce037fa86
+1	360	1783523448909943324	CMakeFiles/drone_controller.dir/src/Navigation.cpp.o	ca74b5003207002
+4	450	1783526052041473474	CMakeFiles/drone_controller.dir/src/main.cpp.o	89df87b24bd916c2
+6	555	1783523518552817141	CMakeFiles/drone_controller.dir/src/RCOverride.cpp.o	c45af2850b033260
+7	477	1783524762289779548	CMakeFiles/drone_controller.dir/src/Telemetry.cpp.o	9f3107b451f0a14e
+5	706	1783526052041807224	CMakeFiles/drone_controller.dir/src/FlightController.cpp.o	6171000ee85a7f7c
+706	746	1783526052743196439	drone_controller	a0fb714a9f3f79b
+5	423	1783526140277946074	CMakeFiles/drone_controller.dir/src/main.cpp.o	89df87b24bd916c2
+5	681	1783526140278194116	CMakeFiles/drone_controller.dir/src/FlightController.cpp.o	6171000ee85a7f7c
+681	721	1783526140953740966	drone_controller	a0fb714a9f3f79b

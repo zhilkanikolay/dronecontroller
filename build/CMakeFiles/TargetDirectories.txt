@@ -1,0 +1,3 @@
+/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir
+/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/edit_cache.dir
+/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/main.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/main.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/main.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/FlightController.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/FlightController.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/FlightController.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/FlightController.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/Navigation.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/Navigation.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/Navigation.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/Navigation.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/RCOverride.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/RCOverride.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/RCOverride.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/RCOverride.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/PID.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/PID.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/PID.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/PID.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/Telemetry.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/Telemetry.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/Telemetry.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/Telemetry.cpp.o"
+},
+{
+  "directory": "/Users/mykolazhylka/dev/cpp/dronecontroller/build",
+  "command": "/usr/bin/c++ -DMAVSDK_SHARED -isystem /opt/homebrew/include -isystem /opt/homebrew/include/mavsdk -std=gnu++20 -arch arm64 -o CMakeFiles/drone_controller.dir/src/Utils.cpp.o -c /Users/mykolazhylka/dev/cpp/dronecontroller/src/Utils.cpp",
+  "file": "/Users/mykolazhylka/dev/cpp/dronecontroller/src/Utils.cpp",
+  "output": "/Users/mykolazhylka/dev/cpp/dronecontroller/build/CMakeFiles/drone_controller.dir/src/Utils.cpp.o"
+}
+]
